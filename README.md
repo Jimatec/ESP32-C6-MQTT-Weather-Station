@@ -159,6 +159,17 @@ Change the default setup password before deployment where appropriate.
 
 This project is based on a real outdoor weather station installation. This repository documents the existing build.
 
+## Development and AI Assistance
+
+This project is based on my own hardware design, practical
+experimentation and real-world implementation.
+
+OpenAI ChatGPT was used as an AI assistant during software
+development, technical documentation and repository preparation.
+
+Engineering decisions, hardware implementation and real-world
+testing were carried out by the author.
+
 ## License
 
 This project is released under the [MIT License](LICENSE).
