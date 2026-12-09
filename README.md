@@ -27,6 +27,20 @@ The original mechanical sensors are connected to a custom prototype board. Senso
 
 See the [hardware documentation](hardware/README.md) and [wiring diagram](hardware/wiring.svg) for connections and component values.
 
+## Sensor References and Sourcing
+
+If you do not have an old weather station to reuse, the following commercial references are useful starting points for sourcing replacement sensors.
+
+| Sensor | Reference | Amazon | AliExpress |
+|---|---|---|---|
+| Cup anemometer | MISOL WH-SP-WS01 | [Search](https://www.amazon.fr/s?k=WH-SP-WS01) | [Search](https://www.aliexpress.com/wholesale?SearchText=WH-SP-WS01) |
+| Wind vane | MISOL WH-SP-WD / MS-WH-SP-WD | [Search](https://www.amazon.fr/s?k=WH-SP-WD) | [Search](https://www.aliexpress.com/wholesale?SearchText=WH-SP-WD) |
+| Tipping bucket rain gauge | MISOL WH-SP-RG | [Search](https://www.amazon.fr/s?k=WH-SP-RG) | [Search](https://www.aliexpress.com/wholesale?SearchText=WH-SP-RG) |
+| Temperature and humidity | DHT22 / AM2302 (3-pin module) | [Search](https://www.amazon.fr/s?k=DHT22+module) | [Search](https://www.aliexpress.com/wholesale?SearchText=DHT22+module) |
+| Complete passive weather sensor kit | MISOL MS-WH-SP-WS02 | [Search](https://www.amazon.fr/s?k=MS-WH-SP-WS02) | [Search](https://www.aliexpress.com/wholesale?SearchText=MS-WH-SP-WS02) |
+
+These are sourcing references, not a guarantee of compatibility or availability. Check connector pinout, passive reed-switch outputs, wind vane resistance values and calibration before purchase. The V7 firmware counts both stable rain gauge transitions for the modified original gauge; a standard momentary-contact replacement may require a different counting mode to avoid double counting. Verify that the DHT22 module includes a data pull-up or provide one if required.
+
 ## Firmware installation
 
 1. Install Arduino IDE and the ESP32 Arduino board package with ESP32-C6 support.
